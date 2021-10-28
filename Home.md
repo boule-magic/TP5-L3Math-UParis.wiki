@@ -1,5 +1,3 @@
-Welcome to the TP5-L3Math-UParis wiki!
-
 * Compiler programme.c : 
 ```
 gcc -Wall programme.c
